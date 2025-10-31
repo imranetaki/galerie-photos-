@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Galerie de photos interactive</title>
+  <style>
+    #image {
+      width: 600px;
+      height: 400px;
+      background-color: #cccccc;
+      background-size: cover;
+      text-align: center;
+      line-height: 400px;
+      font-size: 20px;
+      color: black;
+      margin-bottom: 10px;
+    }
+
+    img.preview {
+      width: 100px;
+      margin: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="image">Hover over an image below to display here</div>
+
+  <img class="preview" src="image1.jpg" alt="Image 1 description" onmouseover="upDate(this)" onmouseout="unDo()">
+  <img class="preview" src="image2.jpg" alt="Image 2 description" onmouseover="upDate(this)" onmouseout="unDo()">
+  <img class="preview" src="image3.jpg" alt="Image 3 description" onmouseover="upDate(this)" onmouseout="unDo()">
+
+  <script src="gallery.js"></script>
+</body>
+</html>
